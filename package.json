@@ -7,10 +7,10 @@
     "cf-typegen": "wrangler types --env-interface CloudflareBindings"
   },
   "dependencies": {
-    "hono": "^4.9.6"
+    "hono": "^4.13.27"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20250911.0",
-    "wrangler": "^4.4.0"
+    "@cloudflare/workers-types": "^4.20260702.1",
+    "wrangler": "^4.176.0"
   }
 }
